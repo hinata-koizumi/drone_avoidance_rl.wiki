@@ -1,22 +1,22 @@
-- **🇯🇵 日本語**
-  - [Home](Home.md)
-  - [システム構成](Architecture.md)
-  - [Docker セットアップ](Docker_Setup.md)
-  - [ROS2 ブリッジノード](ROS2_Bridge.md)
-  - [ドローン SDF モデル](Drone_Model.md)
-  - [強化学習エージェント](Reinforcement_Learning.md)
-  - [CI / テスト](Continuous_Integration.md)
-  - [カスタマイズ手順](Customization.md)
-  - [トラブルシューティング](Troubleshooting.md)
-  - [ライセンス](Licensing.md)
-- **🇬🇧 English**
-  - [Home](Home_en.md)
-  - [System Architecture](Architecture_en.md)
-  - [Docker Setup](Docker_Setup_en.md)
-  - [ROS2 Bridge Nodes](ROS2_Bridge_en.md)
-  - [Drone SDF Model](Drone_Model_en.md)
-  - [Reinforcement Learning Agent](Reinforcement_Learning_en.md)
-  - [CI / Testing](Continuous_Integration_en.md)
-  - [Customization Guide](Customization_en.md)
-  - [Troubleshooting](Troubleshooting_en.md)
-  - [Licensing](Licensing_en.md)
+* **🇯🇵 日本語**
+  * [[ホーム (JP)|Home]]
+  * [[システム構成|Architecture]]
+  * [[Docker セットアップ|Docker_Setup]]
+  * [[ROS2 ブリッジノード|ROS2_Bridge]]
+  * [[ドローン SDF モデル|Drone_Model]]
+  * [[強化学習エージェント|Reinforcement_Learning]]
+  * [[CI / テスト|Continuous_Integration]]
+  * [[カスタマイズ手順|Customization]]
+  * [[トラブルシューティング|Troubleshooting]]
+  * [[ライセンス|Licensing]]
+* **🇬🇧 English**
+  * [[Home (EN)|Home_en]]
+  * [[System Architecture|Architecture_en]]
+  * [[Docker Setup|Docker_Setup_en]]
+  * [[ROS2 Bridge Nodes|ROS2_Bridge_en]]
+  * [[Drone SDF Model|Drone_Model_en]]
+  * [[Reinforcement Learning Agent|Reinforcement_Learning_en]]
+  * [[CI / Testing|Continuous_Integration_en]]
+  * [[Customization Guide|Customization_en]]
+  * [[Troubleshooting|Troubleshooting_en]]
+  * [[Licensing|Licensing_en]]
